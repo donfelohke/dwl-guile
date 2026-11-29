@@ -74,3 +74,8 @@ Preserve upstream history and document each material local change. Prefer a smal
 ## Canonical alignment · 27 November 2026
 
 See [dwl-guile ecosystem alignment](doc/ECOSYSTEM-ALIGNMENT-2026-11-24.md) for the dated cross-project definitions, evidence boundaries and repository-specific responsibilities.
+
+
+## Software freedom and licence provenance
+
+The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). This project must preserve its upstream licence notices, imported component licences and local modification provenance. Do not replace the mixed upstream licence files or assume that the repository-level licence overrides component-level terms. See the decision for compatibility and release checks.
