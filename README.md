@@ -79,3 +79,8 @@ See [dwl-guile ecosystem alignment](doc/ECOSYSTEM-ALIGNMENT-2026-11-24.md) for t
 ## Software freedom and licence provenance
 
 The ecosystem's binding software-freedom baseline is recorded in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). This project must preserve its upstream licence notices, imported component licences and local modification provenance. Do not replace the mixed upstream licence files or assume that the repository-level licence overrides component-level terms. See the decision for compatibility and release checks.
+
+
+## Beauty × Movement ecosystem architecture · 2 December 2026
+
+- [Canonical Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — shared domain matrix, practice responsibilities, research and business boundaries, content/events, governance and R&D roadmap.
