@@ -14,3 +14,7 @@ The README's `make` instruction describes the repository's build entry point. A 
 ## Ecosystem
 
 dwl-guile is a supporting WARENA engineering project, not a separate brand or commercial service. **ONLY NAKEBUSEN TRANSACTS.**
+
+## Portfolio-wide quality standard
+
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
