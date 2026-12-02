@@ -1,0 +1,52 @@
+name: Documentation link validation
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "README.org"
+      - "*.org"
+      - "docs/**"
+      - "doc/**"
+      - ".github/workflows/documentation-links.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "README.org"
+      - "*.org"
+      - "docs/**"
+      - "doc/**"
+      - ".github/workflows/documentation-links.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: documentation-links-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  local-documentation-links:
+    name: Check local documentation links (not runtime validation)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Validate local Markdown, HTML and Org links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --offline
+            --verbose
+            --no-progress
+            README.md README.org *.org docs/**/*.md docs/**/*.org doc/**/*.md doc/**/*.org
+          fail: true
+          format: markdown
+          jobSummary: true
