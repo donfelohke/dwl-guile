@@ -18,7 +18,13 @@ The checked-in Makefile uses pkg-config and wayland-scanner. The package modules
 
 A build environment also needs a C compiler, GNU Make, pkg-config, Wayland protocol data and wayland-scanner. Optional XWayland support is disabled in the checked-in config.mk; enabling it changes the dependency set.
 
-Inspect the configuration and source revision before building. The default make target builds dwl; it does not install it. The Makefile does not currently define a test target. Review the install target and destination before use.
+Inspect the configuration and source revision before building:
+
+```sh
+make
+```
+
+The default make target builds dwl; it does not install it. The Makefile does not currently define a test target. Review the install target and destination before use.
 
 ## Validation record
 
@@ -37,7 +43,7 @@ Keep compile, launch, session and functional validation as separate outcomes.
 
 Preserve upstream licences, copyright notices and attribution. This repository is derived from dwl and related components; it is not a claim of ownership over upstream work. Record the exact upstream base and local delta before asserting compatibility or a clean rebase. Do not replace mixed component licence terms with an assumed repository-wide licence.
 
-See [asset and documentation provenance](docs/ASSET-AND-DOCUMENTATION-PROVENANCE-2026-11-24.md) and the [FELOH Corpus software-freedom decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md).
+See [asset and documentation provenance](docs/ASSET-AND-DOCUMENTATION-PROVENANCE-2026-11-24.md), the [documentation index](docs/README.md) and the [FELOH Corpus software-freedom decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md).
 
 ## Related work
 
